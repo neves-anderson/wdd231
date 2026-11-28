@@ -217,7 +217,6 @@ a:hover {
     font-weight: bold;
 }
 
-/* Cores e Amostras */
 .paleta-cores {
     display: flex;
     flex-direction: column;
@@ -248,7 +247,7 @@ a:hover {
     margin-bottom: 5px;
 }
 
-/* Tipografia */
+
 .tipografia-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -319,7 +318,7 @@ a:hover {
     gap: 10px;
 }
 
-/* Rodapé da Página */
+
 .site-rodape {
     background-color: var(--header-panel-bg);
     border-top: 1px solid var(--border-color);
@@ -333,11 +332,7 @@ a:hover {
     margin-bottom: 0.3rem;
 }
 
-/* ==========================================================================
-   REGRAS DE MEDIA QUERIES (RESPONSIVIDADE)
-   ========================================================================== */
 
-/* Tablets e Celulares em Modo Paisagem (Até 768px) */
 @media (max-width: 768px) {
     .header-container {
         flex-direction: column;
@@ -345,24 +340,24 @@ a:hover {
         text-align: center;
     }
 
-    .brand {
+    .logomarca {
         flex-direction: column;
         gap: 4px;
     }
 
-    .nav-plan ul {
+    .menu-navegacao ul {
         justify-content: center;
     }
 
-    .grid-2col {
+    .grid-identificacao {
         grid-template-columns: 1fr;
     }
 
-    .typography-grid {
+    .tipografia-grid {
         grid-template-columns: 1fr;
     }
 
-    .plan-hero h2 {
+    .hero h2 {
         font-size: 1.6rem;
     }
 
@@ -371,7 +366,7 @@ a:hover {
     }
 }
 
-/* Smartphones em Modo Retrato (Até 480px) */
+
 @media (max-width: 480px) {
     .container {
         width: 95%;
