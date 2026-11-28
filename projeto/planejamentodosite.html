@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento de Planejamento do Site — Cineclube</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="planejamentodosite.css">
+    <link rel="stylesheet" href="planejamentodosite-grande.css">
+>   
+</head>
+<body>
+
+  
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logomarca">
+                <div>
+                    <h1 class="site-titulo">Cineclube</h1>
+                    <p class="site-dominio">www.cineclube.com.br</p>
+                </div>
+            </div>
+            <nav class="menu-navegacao">
+                <ul>
+                    <li><a href="#identificacao">Identificação</a></li>
+                    <li><a href="#finalidade">Finalidade</a></li>
+                    <li><a href="#cenarios">Cenários</a></li>
+                    <li><a href="#cores">Cores</a></li>
+                    <li><a href="#tipografia">Tipografia</a></li>
+                    <li><a href="#wireframe">Wireframe</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+  
+    <main class="container">
+
+       
+        <section class="hero">
+            <h2>Documento de Planejamento do Site</h2>
+           
+        </section>
+
+        
+        <section id="identificacao" class="card">
+            <h2>1. Identificação do Projeto</h2>
+            <div class="grid-identificacao">
+                <div>
+                    <h3>Nome do Site e Domínio</h3>
+                    <p><strong>Nome:</strong> Cineclube</p>
+                    <p><strong>Domínio sugerido:</strong> <a href="https://www.cineclube.com.br" target="_blank" rel="noopener">https://www.cineclube.com.br</a></p>
+                    <p class="description">
+                        <strong>Justificativa do Nome:</strong> O nome justifica-se por se tratar de uma espécie de clube para os amantes do cinema, criando um espaço de encontro virtual onde o usuário encontra indicações diárias/semanais, detalhes sobre obras, clássicos e lançamentos.
+                    </p>
+                </div>
+                <div class="autor-box">
+                    <h3>Desenvolvedor & Localização</h3>
+                    <p><strong>Desenvolvedor:</strong> Anderson de Souza das Neves</p>
+                    <p><strong>Localização:</strong> Manaus — AM, Brasil</p>
+                    <p><strong>Projeto:</strong> S05 — Documento de Planejamento do Site</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="finalidade" class="card">
+            <h2>2. Finalidade do Site</h2>
+            <p>
+                O site <strong>Cineclube</strong> busca apresentar uma solução web centralizada e interativa, voltada à indicação semanal de obras cinematográficas. A plataforma combina a apresentação de recomendações selecionadas, dados sobre a disponibilidade do título em plataformas de <em>streaming</em>, recursos multimídia (trailers) e um painel estruturado com os clássicos e os maiores destaques da história do cinema.
+            </p>
+            <ul class="lista-finalidade">
+                <li>Centralizar recomendações de filmes com foco em curadoria de qualidade.</li>
+                <li>Exibir de forma clara em qual plataforma de streaming o título está disponível.</li>
+                <li>Oferecer trailers integrados e recursos multimídia.</li>
+                <li>Manter catálogo atualizado com lançamentos nos cinemas e novidades no streaming.</li>
+            </ul>
+        </section>
+
+        
+        <section id="cenarios" class="card">
+            <h2>3. Cenários de Uso (Público-Alvo)</h2>
+            <p class="section-intro">Cenários baseados em perguntas frequentes do público-alvo para orientar a arquitetura da interface:</p>
+
+            <div class="cenarios-grid">
+              
+                <article class="cenario-card">
+                    <span class="perfil">Cenário 1</span>
+                    <h3>Onde assistir a um filme</h3>
+                    <p><strong>Perfil:</strong> Usuário que deseja praticidade para escolher um filme para assistir à noite.</p>
+                    <blockquote class="pergunta-visitante">
+                        "Gostaria de assistir ao filme 'Cidade dos Anjos', mas não sei em qual plataforma está disponível?"
+                    </blockquote>
+                    <p class="interface-solution">
+                        <strong>Solução na Interface:</strong> Na grade principal de cartazes, o cartão do filme exibe visivelmente o rótulo <code>Streamer</code> posicionado diretamente abaixo do título.
+                    </p>
+                </article>
+
+             
+                <article class="cenario-card">
+                    <span class="perfil">Cenário 2</span>
+                    <h3>Acompanhar atualizações periódicas</h3>
+                    <p><strong>Perfil:</strong> Usuário que deseja acompanhar os lançamentos nos cinemas e nos provedores de streaming.</p>
+                    <blockquote class="pergunta-visitante">
+                        "Quais filmes estrearão no cinema e nas plataformas de streaming?"
+                    </blockquote>
+                    <p class="interface-solution">
+                        <strong>Solução na Interface:</strong> O site dispõe de uma página dedicada intitulada <strong>"Lançamentos"</strong>, onde são disponibilizadas todas as estreias organizadas por data e plataforma.
+                    </p>
+                </article>
+
+                <article class="cenario-card">
+                    <span class="perfil">Cenário 3</span>
+                    <h3>Receber notificações e destaques</h3>
+                    <p><strong>Perfil:</strong> Usuário entusiasta que quer receber boletins com destaques e clássicos selecionados.</p>
+                    <blockquote class="pergunta-visitante">
+                        "Como fico sabendo dos próximos lançamentos, destaques ou clássicos?"
+                    </blockquote>
+                    <p class="interface-solution">
+                        <strong>Solução na Interface:</strong> O site possui um painel/formulário de captura de newsletter na página inicial, onde o usuário insere seu nome e e-mail para receber as novidades diretamente em sua caixa de entrada.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+     
+        <section id="cores" class="card">
+            <h2>4. Esquema de Cores</h2>
+            <p>A paleta de cores será desenvolvida em tons escuros, remetendo o usuário ao ambiente escuro de uma sala de cinema.</p>
+
+            <div class="paleta-cores">
+                
+                <div class="color-swatch-box">
+                    <div class="swatch" style="background-color:#171513; border: 1px solid #171513;"></div>
+                    <div class="color-info">
+                        <h4>Fundo Geral da Página</h4>
+                        <code>#171513</code>
+                        <p>Tom escuro para reproduzir uma experiência visual de uma sala de cinema.</p>
+                    </div>
+                </div>
+
+                 <div class="color-swatch-box">
+                    <div class="swatch" style="background-color:#000; border: 1px solid #000;"></div>
+                    <div class="color-info">
+                        <h4>Cabeçalho e Rodapé da Página</h4>
+                        <code>#000</code>
+                        <p>Cabeçalho e rodapé escuros para reforçar a sensação de uma sala de cinema.</p>
+                    </div>
+                </div>
+
+                <div class="color-swatch-box">
+                    <div class="swatch" style="background-color: #ffff; border: 1px solid #ffff;"></div>
+                    <div class="color-info">
+                        <h4>Títulos e Textos Principais</h4>
+                        <code>#FFFFF</code>
+                        <p>Cor branca utilizada para títulos, textos de corpo, ícones e elementos primários de navegação.</p>
+                    </div>
+                </div>
+                
+                <div class="color-swatch-box">
+                    <div class="swatch" style="background-color: #d4af37; border: 1px solid #d4af37;"></div>
+                    <div class="color-info">
+                        <h4>Botões e Textos secundários</h4>
+                        <code>#D4AF37</code>
+                        <p>Tom amarelado para ressaltar elementos interativos como botões e wayfinding.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="tipografia" class="card">
+            <h2>5. Tipografia</h2>
+            <p>Seleção tipográfica focada em usabilidade, leitura fluida em telas digitais e hierarquia visual clara:</p>
+
+            <div class="tipografia-grid">
+                <div class="tipografia-box main-font">
+                    <h3>Fonte Principal (Corpo do Texto)</h3>
+                    <p class="font-name">Roboto (sans-serif)</p>
+                    <p class="font-sample">
+                        ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
+                        abcdefghijklmnopqrstuvwxyz<br>
+                        0123456789 — O cinema é a arte de transformar histórias em imagens.
+                    </p>
+                    <p><strong>Aplicação:</strong> Parágrafos, descrições de filmes, itens de listas, formulários e textos gerais.</p>
+                </div>
+
+                <div class="tipografia-box heading-font">
+                    <h3>Fonte de Cabeçalho e Rodapé</h3>
+                    <p class="font-name">Open Sans (sans-serif)</p>
+                    <p class="font-sample">
+                        ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>
+                        abcdefghijklmnopqrstuvwxyz<br>
+                        0123456789 — CINECLUBE: RECOMENDAÇÕES SEMANAIS
+                    </p>
+                    <p><strong>Aplicação:</strong> Títulos da página (H1, H2, H3), menus de navegação do cabeçalho e textos do rodapé.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="wireframe" class="card">
+            <h2>6. Esboço de Wireframe (Página Inicial)</h2>
+            <p>O site será estruturado em três páginas principais: <strong>Página Inicial</strong>, <strong>Lançamentos</strong> e <strong>Clássicos</strong>.
+            Abaixo estão representados os layouts de wireframe para exibição em Telas grandes (Desktop) e Telas pequenas (Mobile).</p>
+
+            <div class="wireframe-tabs">
+                <h3>A. Layout Desktop</h3>
+                <div class="wireframe-mockup desktop-mockup">
+                    <img src="wireframe - desktop.png">
+                </div>
+
+                <h3>B. Layout Mobile</h3>
+                <div class="wireframe-mockup mobile-mockup">
+                    <img src="wireframe - mobile.png">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    
+    <footer class="site-rodape">
+        <div class="container footer-container">
+            <p>&copy; 2026 Cineclube — Anderson Neves - Manaus/AM</p>
+            <p>Documento de Planejamento do Site</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
