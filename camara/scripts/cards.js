@@ -36,8 +36,8 @@ function renderizarCartoes() {
 
   itensTecnologia.forEach((item, index) => {
     const article = document.createElement("article");
-    article.classList.add("card");
-    article.id = `card-${index + 1}`;
+    article.classList.add("cartoes");
+    article.id = `cartoes-${index + 1}`;
    
     const h2 = document.createElement("h2");
     h2.textContent = item.nome;
