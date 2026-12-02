@@ -45,13 +45,11 @@ function renderizarCartoes() {
     const figure = document.createElement("figure");
     const img = document.createElement("img");
     img.src = item.imagem;
-    img.alt = item.nome;
+    
     img.width = 300;
     img.height = 200;
 
     const figcaption = document.createElement("figcaption");
-    figcaption.textContent = item.nome;
-
     figure.appendChild(img);
     figure.appendChild(figcaption);
 
