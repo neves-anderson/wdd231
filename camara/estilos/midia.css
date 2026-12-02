@@ -88,28 +88,6 @@
   }
 }
 
-/* Telas Médias (641px a 1024px) */
-@media (min-width: 641px) and (max-width: 1024px) {
-  .grid-container {
-    grid-template-columns: 1fr 1fr;
-    grid-template-areas:
-      "card1 card2"
-      "card3 card4"
-      "card5 card6"
-      "card7 card8";
-  }
-}
-
-/* Telas Grandes (1025px ou mais) */
-@media (min-width: 1025px) {
-  .grid-container {
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-areas:
-      "card1 card2 card3 card4"
-      "card5 card6 card7 card8";
-  }
-}
-
 #card-1 { 
     grid-area: card1;
 }

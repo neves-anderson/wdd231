@@ -1,3 +1,25 @@
+/* Telas Médias (641px a 1024px) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "card1 card2"
+      "card3 card4"
+      "card5 card6"
+      "card7 card8";
+  }
+}
+
+/* Telas Grandes (1025px ou mais) */
+@media (min-width: 1025px) {
+  .grid-container {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "card1 card2 card3 card4"
+      "card5 card6 card7 card8";
+  }
+}
+
 @media screen and (min-width: 768px) {
     #hamburger-btn {
         display: none;
@@ -111,7 +133,6 @@
         margin-bottom: 1rem;
     }
 
-    
     .membro-cards {
         display: flex;
         flex-direction: column;
@@ -144,7 +165,6 @@
         font-size: 0.9rem;
     }
 
-    
     .radio-fieldset {
         border: none;
         padding: 0;
@@ -166,7 +186,6 @@
         margin-bottom: 0.4rem;
     }
 
-  
     .submit-btn {
         background-color: #081a89;
         color: #ffffff;
