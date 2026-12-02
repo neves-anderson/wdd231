@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f6f9;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#mensagem-visita {
+  background-color: #e3f2fd;
+  border-left: 5px solid #4a65a9;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.grid-container {
+  display: grid;
+  gap: 20px;
+}
+
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+  color: #1a237e;
+}
+
+.card figure {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.card figure img {
+  width: 100%;
+  max-width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card figure figcaption {
+  font-size: 0.85rem;
+  color: #000;
+  margin-top: 4px;
+}
+
+.card address {
+  font-style: normal;
+  font-size: 0.9rem;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.card button {
+  background-color: #1a237e;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.2s;
+}
+
+.card button:hover {
+  background-color: #283593;
+}
+
+/* Telas Pequenas (320px a 640px) */
+@media (min-width: 320px) and (max-width: 640px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "card1"
+      "card2"
+      "card3"
+      "card4"
+      "card5"
+      "card6"
+      "card7"
+      "card8";
+  }
+}
+
+/* Telas Médias (641px a 1024px) */
+@media (min-width: 641px) and (max-width: 1024px) {
+  .grid-container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+      "card1 card2"
+      "card3 card4"
+      "card5 card6"
+      "card7 card8";
+  }
+}
+
+/* Telas Grandes (1025px ou mais) */
+@media (min-width: 1025px) {
+  .grid-container {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "card1 card2 card3 card4"
+      "card5 card6 card7 card8";
+  }
+}
+
+#card-1 { 
+    grid-area: card1;
+}
+
+#card-2 { 
+    grid-area: card2;
+}
+
+#card-3 { 
+    grid-area: card3; 
+}
+
+#card-4 { 
+    grid-area: card4; 
+}
+
+#card-5 { 
+    grid-area: card5; 
+}
+
+#card-6 { 
+    grid-area: card6; 
+}
+
+#card-7 { 
+    grid-area: card7; 
+}
+
+#card-8 { 
+    grid-area: card8;
+}

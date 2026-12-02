@@ -10,14 +10,14 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="estilos/telas-pequenas.css">
     <link rel="stylesheet" href="estilos/telas-grandes.css">
+    <link rel="stylesheet" href="estilos/midia.css">
 
     <script src="scripts/navegacao.js" defer></script>
-    <script src="scripts/clima.js" defer></script>
-    <script src="scripts/spotlight.js" defer></script>
     <script src="scripts/data.js" defer></script>
+    <script type="module" src="scripts/visitante.js" defer></script>
 
     <link rel="icon" href="imagens/favicon.ico">
 
@@ -41,15 +41,21 @@
 
         <nav id="nav-menu">
             <ul>
-                <li><a href="index.html" class="active" aria-current="page">Início</a></li>
+                <li><a href="index.html">Início</a></li>
                 <li><a href="diretorio.html">Diretório</a></li>
                 <li><a href="associacao.html">Associar-se</a></li>
-                <li><a href="#">Descobrir</a></li>
+                <li><a href="sobre.html" class="active" aria-current="page">Sobre nós</a></li>
             </ul>
         </nav>
     </header>
 
-    
+    <main>
+        <!-- Área para exibição da mensagem de tempo de visita -->
+        <div id="mensagem-visita"></div>
+
+        <!-- Container dos 8 cartões organizados por CSS Grid Template Areas -->
+        <section id="grid-cartoes" class="grid-container"></section>
+    </main>
 
    
     <footer>

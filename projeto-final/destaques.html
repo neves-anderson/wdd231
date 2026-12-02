@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171513">
+  <meta name="description" content="Uma seleção especial de filmes clássicos e favoritos da curadoria do CineClube.">
+  <meta name="author" content="Anderson de Souza das Neves">
+  <title>CineClube — Filmes em Destaque</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/cineclube.css">
+  <script src="scripts/cineclube.js" defer></script>
+</head>
+<body data-page="highlights">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="CineClube — Página inicial">
+        <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="eager">
+      </a>
+      <button class="menu-toggle" id="menu-button" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+      </button>
+      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" data-page-link="home">Página inicial</a></li>
+          <li><a href="lancamentos.html" data-page-link="launches">Lançamentos</a></li>
+          <li><a href="destaques.html" data-page-link="highlights" aria-current="page">Destaques</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container site-main">
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+      <div class="hero-badge">
+        <span class="line"></span>
+        <span>FILMES PARA REVIVER — E REDESCOBRIR</span>
+      </div>
+      <h1>Histórias que<br><em>não saem de cena.</em></h1>
+      <p>Favoritos, clássicos e filmes que sempre encontram um novo motivo para voltar à tela.</p>
+    </section>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Navegação estrutural">
+      <a href="index.html">Início</a> / <span aria-current="page">Destaques</span>
+    </nav>
+
+    <!-- Seção Destaques -->
+    <section class="destaques-section" aria-labelledby="highlights-title">
+      <div class="section-header-top">
+        <div class="section-titles">
+          <span class="sub-label">FAVORITOS DA CURADORIA</span>
+          <h2 id="highlights-title">Destaques</h2>
+        </div>
+        <span class="counter" id="destaquesCounter">Carregando histórias...</span>
+      </div>
+      <p class="section-desc">Algumas histórias atravessam gerações. Aqui, cada escolha tem personalidade, emoção e espaço para ficar com você.</p>
+
+      <!-- Grid de Cards (Preenchido dinamicamente via JavaScript) -->
+      <div class="cards-grid" id="moviesGrid"></div>
+
+      <p class="editorial-notice">Os títulos são sugestões editoriais. A disponibilidade para assistir pode variar conforme a região e o serviço de streaming.</p>
+    </section>
+
+    <!-- CTA Bottom Banner -->
+    <section class="cta-banner">
+      <div class="cta-content">
+        <div class="cta-sparkle">
+          <span>SEMPRE CABE UMA NOVIDADE</span>
+        </div>
+        <h3>A próxima descoberta está por vir.</h3>
+      </div>
+      <a href="lancamentos.html" class="cta-button">Ver lançamentos &rarr;</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="index.html" aria-label="CineClube — Página inicial">
+        <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="lazy">
+      </a>
+      <div class="footer-copy">
+        <p>© <span id="anoAtual"></span> CineClube · Anderson Neves.</p>
+        <p>Última atualização: <time id="dataModificacao"></time></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

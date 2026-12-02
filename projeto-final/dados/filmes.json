@@ -1,0 +1,280 @@
+[
+{
+"titulo": "Cidade dos Anjos",
+"genero": "ROMANCE",
+"ano": 1998,
+"diretor": "Brad Silberling",
+"sinopse": "Uma médica e um anjo se encontram em uma história delicada sobre escolha e humanidade.",
+"poster": "imagens/cidade-dos-anjos.webp",
+"streamer": "https://www.netflix.com/br/title/60000724",
+"categoria": "destaques"
+},
+{
+
+"titulo": "A Chegada",
+"genero": "FICÇÃO CIENTÍFICA",
+"ano": 2016,
+"diretor": "Denis Villeneuve",
+"sinopse": "Uma linguista tenta encontrar uma linguagem comum com visitantes de outro mundo.",
+"poster": "imagens/a-chegada.webp",
+"streamer": "https://www.netflix.com/br/title/80166929",
+"categoria": "destaques"
+},
+{
+"titulo": "Tudo em Todo Lugar ao Mesmo Tempo",
+"genero": "AVENTURA",
+"ano": 2022,
+"diretor": "Daniel Kwan, Daniel Scheinert",
+"sinopse": "Uma aventura multiversal sobre família, identidade e as infinitas possibilidades da vida.",
+"poster": "imagens/tudo-em-todo-lugar-ao-mesmo-tempo.webp",
+"streamer": "https://www.netflix.com/br/title/80244456",
+"categoria": "lancamentos"
+},
+{
+"titulo": "Central do Brasil",
+"genero": "DRAMA",
+"ano": 1998,
+"diretor": "Walter Salles",
+"sinopse": "Uma ex-professora e um menino cruzam o país em busca de respostas e de um novo começo.",
+"poster": "imagens/central-do-brasil.webp",
+"streamer": "https://www.netflix.com/br/title/80166929",
+"categoria": "destaques"
+},
+{
+"titulo": "Duna: Parte Dois",
+"genero": "FICÇÃO CIENTÍFICA",
+"ano": 2024,
+"diretor": "Denis Villeneuve",
+"sinopse": "Paul Atreides se une aos Fremen em uma jornada épica pelo destino de Arrakis.",
+"poster": "imagens/duna-parte-dois.webp",
+"streamer": "https://www.max.com/br/pt/movies/dune-part-two/4c26b5c3-63eb-460d-9b59-4d6b6bf099d0",
+"categoria": "destaques"
+},
+{
+"titulo": "Rivais",
+"genero": "DRAMA",
+"ano": 2024,
+"diretor": "Luca Guadagnino",
+"sinopse": "Uma ex-tenista transforma uma disputa esportiva em um duelo pessoal intenso.",
+"poster": "imagens/rivais.webp",
+"streamer": "https://www.primevideo.com/detail/0QJ1Q5K87Z8M",
+"categoria": "destaques"
+},
+{
+"titulo": "Divertida Mente 2",
+"genero": "ANIMAÇÃO",
+"ano": 2024,
+"diretor": "Kelsey Mann",
+"sinopse": "Riley cresce — e novas emoções chegam para bagunçar, expandir e enriquecer a central de comando.",
+"poster": "imagens/divertida-mente-2.webp",
+"streamer": "https://www.disneyplus.com/movies/inside-out-2/4W1N2O0k9XpQ",
+"categoria": "destaques"
+},
+{
+"titulo": "Ainda Estou Aqui",
+"genero": "DRAMA",
+"ano": 2024,
+"diretor": "Walter Salles","sinopse": "Em meio à ditadura, Eunice Paiva luta para manter a família unida e buscar respostas.",
+"poster": "imagens/ainda-estou-aqui.webp",
+"streamer": "https://www.globoplay.globo.com",
+"categoria": "destaques"
+},
+{
+"titulo": "O Poderoso Chefão",
+"genero": "DRAMA",
+"ano": 1972,
+"diretor": "Francis Ford Coppola",
+"sinopse": "O patriarca de uma dinastia do crime organizado transfere o controle de seu império para seu filho relutante.",
+"poster": "imagens/o-poderoso-chefao.webp",
+"streamer": "https://www.paramountplus.com/br/movies/the-godfather/0JBZSS9ZNMVEQ2YUFOX2CGFOA0",
+"categoria": "classicos"
+},
+{
+"titulo": "Matrix",
+"genero": "FICÇÃO CIENTÍFICA",
+"ano": 1999,
+"diretor": "Lana Wachowski, Lilly Wachowski",
+"sinopse": "Um jovem computador descobre que a realidade em que vive é uma simulação criada por inteligências artificiais.",
+"poster": "imagens/matrix.webp",
+"streamer": "https://www.max.com/br/pt/movies/the-matrix/8cb45d62-67ab-4fa2-9383-75058eb7b8b2",
+"categoria": "classicos"
+},
+{
+"titulo": "A Viagem de Chihiro",
+"genero": "ANIMAÇÃO",
+"ano": 2001,"diretor": "Hayao Miyazaki","sinopse": "Uma garota de dez anos precisa trabalhar em uma casa de banhos mágica para libertar seus pais.",
+"poster": "imagens/a-viagem-de-chihiro.webp",
+"streamer": "https://www.netflix.com/br/title/60023642",
+"categoria": "classicos"
+},
+{
+"titulo": "Interstellar",
+"genero": "FICÇÃO CIENTÍFICA",
+"ano": 2014,
+"diretor": "Christopher Nolan",
+"sinopse": "Uma equipe de exploradores viaja através de um buraco de minhoca no espaço para garantir a sobrevivência da humanidade.",
+"poster": "imagens/interstellar.webp",
+"streamer": "https://www.max.com/br/pt/movies/interstellar/81211e49-8c6c-48c2-a7d0-1c9f41fa4c11",
+"categoria": "destaques"
+},
+{
+"titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+"genero": "FANTASIA",
+"ano": 2001,
+"diretor": "Peter Jackson",
+"sinopse": "Um jovem hobbit herda um anel mágico e parte em uma jornada perigosa para destruí-lo no Monte da Perdição.",
+"poster": "imagens/o-senhor-dos-aneis-a-sociedade-do-anel.webp",
+"streamer": "https://www.max.com/br/pt/movies/the-lord-of-the-rings-the-fellowship-of-the-ring/d7cf6137-0131-4a18-9fc3-4696144e083c",
+"categoria": "classicos"
+},
+{
+"titulo": "Pulp Fiction: Tempo de Violência",
+"genero": "CRIME",
+"ano": 1994,
+"diretor": "Quentin Tarantino",
+"sinopse": "As vidas de dois assassinos de aluguel, uma mulher de boxeador e um casal de assaltantes se cruzam de forma surpreendente.",
+"poster": "imagens/pulp-fiction.webp",
+"streamer": "https://www.netflix.com/br/title/880640",
+"categoria": "classicos"
+},
+{
+"titulo": "O Espetacular Homem-Aranha",
+"genero": "AÇÃO",
+"ano": 2012,
+"diretor": "Marc Webb",
+"sinopse": "Peter Parker tenta descobrir a verdade sobre o desaparecimento de seus pais enquanto enfrenta uma nova ameaça em Nova York.",
+"poster": "imagens/o-espetacular-homem-aranha.webp",
+"streamer": "https://www.disneyplus.com/movies/the-amazing-spider-man/4oG1V3cE7uE1",
+"categoria": "destaques"
+},
+{
+"titulo": "O Show de Truman",
+"genero": "DRAMA",
+"ano": 1998,
+"diretor": "Peter Weir",
+"sinopse": "Um vendedor de seguros descobre que toda a sua vida é na verdade um reality show transmitido globalmente.",
+"poster": "imagens/o-show-de-truman.webp",
+"streamer": "https://www.primevideo.com/detail/0S3C2W45781P",
+"categoria": "classicos"
+},
+{
+"titulo": "Batman: O Cavaleiro das Trevas",
+"genero": "AÇÃO",
+"ano": 2008,
+"diretor": "Christopher Nolan",
+"sinopse": "Com a ajuda do tenente Gordon e do promotor Harvey Dent, Batman tenta deter o caótico vilão conhecido como Coringa.",
+"poster": "imagens/batman-o-cavaleiro-das-trevas.webp",
+"streamer": "https://www.max.com/br/pt/movies/the-dark-knight/67104b2b-0f2c-473d-8153-61b40ab7183e",
+"categoria": "destaques"
+},
+{
+"titulo": "Gladiador",
+"genero": "AÇÃO",
+"ano": 2000,
+"diretor": "Ridley Scott",
+"sinopse": "Um antigo general romano busca vingança contra o imperador corrupto que assassinou sua família e o enviou para a escravidão.",
+"poster": "imagens/gladiador.webp",
+"streamer": "https://www.primevideo.com/detail/0L4938J8S39Q",
+"categoria": "classicos"
+},
+{
+"titulo": "Parasita",
+"genero": "SUSPENSE",
+"ano": 2019,
+"diretor": "Bong Joon Ho",
+"sinopse": "Uma família desempregada se infiltra na rotina de uma família rica com consequências imprevisíveis e assustadoras.",
+"poster": "imagens/parasita.webp",
+"streamer": "https://www.max.com/br/pt/movies/parasite/a7c61556-9d39-4d8b-8217-1f496155c2f0",
+"categoria": "destaques"
+},
+{
+"titulo": "Clube da Luta",
+"genero": "DRAMA",
+"ano": 1999,
+"diretor": "David Fincher",
+"sinopse": "Um trabalhador de escritório insomne forma um clube de lutas clandestino com um vendedor de sabão misterioso.",
+"poster": "imagens/clube-da-luta.webp",
+"streamer": "https://www.disneyplus.com/movies/fight-club/2X7H4k2A8n0B",
+"categoria": "classicos"
+},
+{
+"titulo": "Viva: A Vida é uma Festa",
+"genero": "ANIMAÇÃO",
+"ano": 2017,
+"diretor": "Lee Unkrich, Adrian Molina",
+"sinopse": "Um jovem garoto apaixonado por música entra no Mundo dos Mortos para desvendar os mistérios de sua família.",
+"poster": "imagens/viva-a-vida-e-uma-festa.webp",
+"streamer": "https://www.disneyplus.com/movies/coco/2uG81P3m1k5X",
+"categoria": "destaques"
+},
+{
+"titulo": "O Grande Truque",
+"genero": "SUSPENSE",
+"ano": 2006,
+"diretor": "Christopher Nolan",
+"sinopse": "Dois ilusionistas rivais em Londres entram em uma obsessiva competição de superioridade técnica que exige sacrifícios devastadores.",
+"poster": "imagens/o-grande-truque.webp",
+"streamer": "https://www.max.com/br/pt/movies/the-prestige/39105c3b-51b6-455a-ba3d-7185c18d3f1a",
+"categoria": "destaques"
+},
+{
+"titulo": "La La Land: Cantando Estações",
+"genero": "MUSICAL",
+"ano": 2016,
+"diretor": "Damien Chazelle",
+"sinopse": "Um pianista de jazz e uma aspirante a atriz tentam conciliar suas carreiras e seu romance em Los Angeles.",
+"poster": "imagens/la-la-land.webp",
+"streamer": "https://www.primevideo.com/detail/0QJ593L1357P",
+"categoria": "destaques"
+},
+{
+"titulo": "Whiplash: Em Busca da Perfeição",
+"genero": "DRAMA",
+"ano": 2014,
+"diretor": "Damien Chazelle",
+"sinopse": "Um jovem baterista de jazz sonha com a grandeza, mas é levado ao limite por um instrutor impiedoso e exigente.",
+"poster": "imagens/whiplash.webp",
+"streamer": "https://www.netflix.com/br/title/70299287",
+"categoria": "destaques"
+},
+{
+"titulo": "De Volta para o Futuro",
+"genero": "AVENTURA",
+"ano": 1985,
+"diretor": "Robert Zemeckis",
+"sinopse": "Um adolescente é enviado acidentalmente de volta a 1955 em uma máquina do tempo construída em um carro por seu amigo cientista.",
+"poster": "imagens/de-volta-para-o-futuro.webp",
+"streamer": "https://www.primevideo.com/detail/0R4197N8S09Q",
+"categoria": "classicos"
+},
+{
+"titulo": "O Silêncio dos Inocentes",
+"genero": "SUSPENSE",
+"ano": 1991,
+"diretor": "Jonathan Demme",
+"sinopse": "Uma jovem estagiária do FBI busca conselho com um psiquiatra brilhante e assassino em série encarcerado para capturar outro homicida.",
+"poster": "imagens/o-silencio-dos-inocentes.webp",
+"streamer": "https://www.primevideo.com/detail/0M7934P1257P",
+"categoria": "classicos"
+},
+{
+"titulo": "Forrest Gump: O Contador de Histórias",
+"genero": "DRAMA",
+"ano": 1994,
+"diretor": "Robert Zemeckis",
+"sinopse": "As décadas de história dos EUA se desenrolam sob a perspectiva de um homem do Alabama com bom coração e habilidades extraordinárias.",
+"poster": "imagens/forrest-gump.webp",
+"streamer": "https://www.paramountplus.com/br/movies/forrest-gump/0L7914N8S19Q",
+"categoria": "classicos"
+},
+{
+"titulo": "O Resgate do Soldado Ryan",
+"genero": "GUERRA",
+"ano": 1998,
+"diretor": "Steven Spielberg",
+"sinopse": "Na Segunda Guerra Mundial, um grupo de soldados americanos vai além das linhas inimigas para resgatar um paraquedista que perdeu três irmãos.",
+"poster": "imagens/o-resgate-do-soldado-ryan.webp",
+"streamer": "https://www.netflix.com/br/title/567043",
+"categoria": "classicos"
+}
+]

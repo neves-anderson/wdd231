@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171513">
+  <meta name="description" content="Uma página de dicas de filmes para quem ama o cinema. Descubra clássicos e novidades no CineClube.">
+  <meta name="author" content="Anderson de Souza das Neves">
+  <title>CineClube — Histórias que emocionam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos/cineclube.css">
+  <script src="scripts/cineclube.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="CineClube — Página inicial">
+        <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="eager">
+      </a>
+      <button class="menu-toggle" id="menu-button" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
+        <span class="menu-icon" aria-hidden="true">☰</span>
+      </button>
+      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+        <ul>
+          <li><a href="index.html" data-page-link="home" aria-current="page">Página inicial</a></li>
+          <li><a href="lancamentos.html" data-page-link="launches">Lançamentos</a></li>
+          <li><a href="destaques.html" data-page-link="highlights">Destaques</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="site-main">
+    <!-- Hero Carousel -->
+    <section class="hero-carousel" data-carousel aria-roledescription="carrossel" aria-label="Filmes em destaque no CineClube">
+      <div class="hero-slides" id="hero-slides">
+        <article class="hero-slide is-active" data-slide aria-roledescription="slide" aria-label="1 de 3" aria-hidden="false">
+          <img class="hero-image" src="imagens/sala-classica.jpg" alt="Sala de cinema clássica com poltronas vermelhas e tela iluminada" width="1200" height="600" loading="eager">
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Um clube para quem ama cinema</p>
+            <h1>Mais do que assistir.<br><em>Sentir o cinema.</em></h1>
+            <p>Grandes histórias, novas descobertas e aquele filme que chega na hora certa.</p>
+            <a class="button button-gold" href="lancamentos.html">Descubra os lançamentos <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="hero-slide" data-slide aria-roledescription="slide" aria-label="2 de 3" aria-hidden="true">
+          <img class="hero-image" src="imagens/sala-escura.jpg" alt="Fileiras de poltronas em uma sala de cinema escura" width="1200" height="600" loading="lazy">
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Para a próxima sessão</p>
+            <h2>Uma boa história<br><em>sempre encontra você.</em></h2>
+            <p>Deixe a curiosidade escolher. A próxima grande descoberta está a um play de distância.</p>
+            <a class="button button-gold" href="destaques.html">Explore os destaques <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="hero-slide" data-slide aria-roledescription="slide" aria-label="3 de 3" aria-hidden="true">
+          <img class="hero-image" src="imagens/sessao-cheia.jpg" alt="Público reunido em uma sessão de cinema" width="1200" height="600" loading="lazy">
+          <div class="hero-shade"></div>
+          <div class="hero-content">
+            <p class="eyebrow"><span class="eyebrow-line"></span>Clássicos e novidades</p>
+            <h2>O filme termina.<br><em>A conversa continua.</em></h2>
+            <p>Uma seleção feita para rever, descobrir e compartilhar — sem perder a magia da tela grande.</p>
+            <a class="button button-gold" href="destaques.html">Encontre seu próximo filme <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+      <div class="carousel-controls">
+        <div class="carousel-dots" aria-label="Escolher slide">
+          <button class="carousel-dot is-active" type="button" data-slide-to="0" aria-label="Mostrar slide 1 de 3" aria-pressed="true"></button>
+          <button class="carousel-dot" type="button" data-slide-to="1" aria-label="Mostrar slide 2 de 3" aria-pressed="false"></button>
+          <button class="carousel-dot" type="button" data-slide-to="2" aria-label="Mostrar slide 3 de 3" aria-pressed="false"></button>
+        </div>
+        <div class="carousel-arrows">
+          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Slide anterior"><span aria-hidden="true">←</span></button>
+          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Próximo slide"><span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <p class="visually-hidden" data-carousel-status aria-live="polite" aria-atomic="true">Slide 1 de 3</p>
+    </section>
+
+    <!-- Escolhas CineClube -->
+    <section class="content-section" aria-labelledby="home-films-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span>Escolhas CineClube</p>
+          <h2 id="home-films-title">Uma boa história<br><em>por vez.</em></h2>
+        </div>
+        <a class="text-link" href="destaques.html">Ver todos os destaques <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="section-intro">Filmes de diferentes tempos e lugares, reunidos para inspirar sua próxima sessão.</p>
+      
+      <!-- Grade preenchida dinamicamente via JS -->
+      <div class="film-grid" id="filmesLancamentosGrid"></div>
+    </section>
+
+    <section class="editorial-callout" aria-labelledby="callout-title">
+      <div class="callout-mark" aria-hidden="true">✳</div>
+      <div>
+        <p class="eyebrow">O cinema é melhor em boa companhia</p>
+        <h2 id="callout-title">Qual história vai ficar com você?</h2>
+      </div>
+      <a class="button button-outline" href="lancamentos.html">Conheça os lançamentos <span aria-hidden="true">→</span></a>
+    </section>
+
+    <!-- Formulário -->
+    <section class="newsletter-section" aria-labelledby="newsletter-title">
+      <div class="newsletter-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Bilheteria de novidades</p>
+        <h2 id="newsletter-title">Histórias que ficam, <em>na sua caixa.</em></h2>
+        <p>Novos filmes, clássicos e recomendações para inspirar a próxima sessão.</p>
+      </div>
+      <form class="newsletter-form" data-newsletter-form>
+        <label for="newsletter-email">Seu e-mail</label>
+        <div class="newsletter-fields">
+          <input id="newsletter-email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" aria-describedby="newsletter-note newsletter-status" required>
+          <button class="button button-gold" type="submit">Quero receber novidades <span aria-hidden="true">→</span></button>
+        </div>
+        <label class="newsletter-consent">
+          <input name="consent" type="checkbox" required>
+          <span>Aceito receber novidades do CineClube por e-mail.</span>
+        </label>
+        <p class="newsletter-note" id="newsletter-note">Receba semanalmente dicas e novidades sobre filmes diretamente no seu e-mail.</p>
+        <p class="newsletter-status" id="newsletter-status" data-newsletter-status role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- Modal de Confirmação -->
+    <div class="modal-overlay" id="successModal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle">
+      <div class="modal-card">
+        <div class="modal-icon" aria-hidden="true">👍</div>
+        <h3 class="modal-title" id="modalTitle">Inscrição Confirmada!</h3>
+        <p class="modal-body" id="modalContent">
+          Obrigado por se juntar ao CineClube. Em breve, você receberá novidades e recomendações de filmes no seu e-mail!
+        </p>
+        <button class="modal-close-btn" id="closeModalBtn" type="button">Fechar</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand brand-footer" href="index.html" aria-label="CineClube — Página inicial">
+        <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="lazy">
+      </a>
+      <div class="footer-copy">
+        <p>&copy; <span id="anoAtual"></span> CineClube · Anderson Neves.</p>
+        <p>Última atualização: <time id="dataModificacao"></time></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
