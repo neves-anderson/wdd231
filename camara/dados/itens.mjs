@@ -2,7 +2,7 @@ export const itensTecnologia = [
   {
     id: 1,
     nome: "IA & Robótica",
-    endereco: "Av. André Araújo, 1500 - Aleixo, Manaus - AM",
+    endereco: "Av. Constantino Nery, 1500 - Aleixo, Manaus - AM",
     descricao: "Centro avançado de pesquisa em inteligência artificial, aprendizado de máquina e automação robótica industrial.",
     imagem: "imagens/robotica.webp"
   },
