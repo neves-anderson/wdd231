@@ -13,119 +13,70 @@
   <link rel="stylesheet" href="estilos/cineclube.css">
   <script src="scripts/cineclube.js" defer></script>
 </head>
-<body data-page="launches">
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="CineClube — Página inicial">
+<body data-pagina="lancamentos">
+  <header class="cabecalho-site">
+    <div class="cabecalho-conteudo">
+      <a class="marca" href="index.html" aria-label="CineClube — Página inicial">
         <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="eager">
       </a>
-      <button class="menu-toggle" id="menu-button" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
-        <span class="menu-icon" aria-hidden="true">☰</span>
+      <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">
+        <span class="icone-menu" aria-hidden="true">☰</span>
       </button>
-      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+      <nav class="navegacao-site" id="menu-principal" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html" data-page-link="home">Página inicial</a></li>
-          <li><a href="lancamentos.html" data-page-link="launches" aria-current="page">Lançamentos</a></li>
-          <li><a href="destaques.html" data-page-link="highlights">Destaques</a></li>
+          <li><a href="index.html" data-link-pagina="inicio">Página inicial</a></li>
+          <li><a href="lancamentos.html" data-link-pagina="lancamentos" aria-current="page">Lançamentos</a></li>
+          <li><a href="destaques.html" data-link-pagina="destaques">Destaques</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="conteudo" class="site-main inner-main">
-    <section class="page-masthead masthead--launch" aria-labelledby="page-title">
-      <div class="masthead-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span>Novas histórias na tela</p>
-        <h1 id="page-title">Chegou a hora<br><em>de dar o play.</em></h1>
+  <main id="conteudo-principal" class="principal-site principal-interno">
+    <section class="topo-pagina topo-lancamento" aria-labelledby="titulo-pagina">
+      <div class="conteudo-topo">
+        <p class="subtitulo-destaque"><span class="linha-subtitulo"></span>Novas histórias na tela</p>
+        <h1 id="titulo-pagina">Chegou a hora<br><em>de dar o play.</em></h1>
         <p>Uma seleção de filmes recentes para descobrir, comentar e levar para a próxima sessão.</p>
       </div>
     </section>
 
-    <nav class="breadcrumbs" aria-label="Navegação estrutural">
+    <nav class="caminho-navegacao" aria-label="Navegação estrutural">
       <a href="index.html">Início</a> <span aria-hidden="true">/</span> <span aria-current="page">Lançamentos</span>
     </nav>
 
-    <section class="content-section catalog-section" aria-labelledby="launch-title">
-      <div class="section-heading section-heading-compact">
+    <section class="secao-conteudo secao-catalogo" aria-labelledby="titulo-lancamentos">
+      <div class="cabecalho-secao cabecalho-secao-compacto">
         <div>
-          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span>Novidades para sua lista</p>
-          <h2 id="launch-title">Lançamentos</h2>
+          <p class="subtitulo-destaque subtitulo-escuro"><span class="linha-subtitulo"></span>Novidades para sua lista</p>
+          <h2 id="titulo-lancamentos">Lançamentos</h2>
         </div>
-        <p class="catalog-count">04 histórias selecionadas</p>
+        <p class="total-catalogo">Carregando histórias...</p>
       </div>
-      <p class="section-intro">Uma mistura de aventura, emoção e boas surpresas — com o ano de estreia indicado para facilitar a sua busca.</p>
-      
-      <div class="film-grid">
-        <article class="film-card">
-          <div class="film-poster">
-            <img src="imagens/duna-parte-dois.webp" alt="Poster do filme Duna: Parte Dois" class="poster-image" width="300" height="450" loading="lazy">
-          </div>
-          <div class="film-info">
-            <div class="film-meta"><span>FICÇÃO CIENTÍFICA</span><span>2024</span></div>
-            <h3>Duna: Parte Dois</h3>
-            <p>Paul Atreides se une aos Fremen em uma jornada épica pelo destino de Arrakis.</p>
-            <p class="film-credit">Direção: Denis Villeneuve</p>
-          </div>
-        </article>
+      <p class="introducao-secao">Uma mistura de aventura, emoção e boas surpresas — com o ano de estreia indicado para facilitar a sua busca.</p>
 
-        <article class="film-card">
-          <div class="film-poster">
-            <img src="imagens/rivais.webp" alt="Poster do filme Rivais" class="poster-image" width="300" height="450" loading="lazy">
-          </div>
-          <div class="film-info">
-            <div class="film-meta"><span>DRAMA</span><span>2024</span></div>
-            <h3>Rivais</h3>
-            <p>Uma ex-tenista transforma uma disputa esportiva em um duelo pessoal intenso.</p>
-            <p class="film-credit">Direção: Luca Guadagnino</p>
-          </div>
-        </article>
-
-        <article class="film-card">
-          <div class="film-poster">
-            <img src="imagens/divertida-mente-2.webp" alt="Poster do filme Divertida Mente 2" class="poster-image" width="300" height="450" loading="lazy">
-          </div>
-          <div class="film-info">
-            <div class="film-meta"><span>ANIMAÇÃO</span><span>2024</span></div>
-            <h3>Divertida Mente 2</h3>
-            <p>Riley cresce — e novas emoções chegam para bagunçar, expandir e enriquecer a central de comando.</p>
-            <p class="film-credit">Animação · Família</p>
-          </div>
-        </article>
-
-        <article class="film-card">
-          <div class="film-poster">
-            <img src="imagens/ainda-estou-aqui.webp" alt="Poster do filme Ainda Estou Aqui" class="poster-image" width="300" height="450" loading="lazy">
-          </div>
-          <div class="film-info">
-            <div class="film-meta"><span>DRAMA</span><span>2024</span></div>
-            <h3>Ainda Estou Aqui</h3>
-            <p>Em meio à ditadura, Eunice Paiva luta para manter a família unida e buscar respostas.</p>
-            <p class="film-credit">Direção: Walter Salles</p>
-          </div>
-        </article>
-      </div>
-
-      
+      <!-- Grade preenchida dinamicamente via JS com categoria "lancamentos" -->
+      <div class="grade-filmes" id="grade-lancamentos"></div>
     </section>
 
-    <section class="editorial-callout" aria-labelledby="launch-callout">
-      <div class="callout-mark" aria-hidden="true">✳</div>
+    <section class="chamada-editorial" aria-labelledby="chamada-lancamentos">
+      <div class="marca-chamada" aria-hidden="true">✳</div>
       <div>
-        <p class="eyebrow">Tem história para todo momento</p>
-        <h2 id="launch-callout">Que tal revisitar um clássico?</h2>
+        <p class="subtitulo-destaque">Tem história para todo momento</p>
+        <h2 id="chamada-lancamentos">Que tal revisitar um clássico?</h2>
       </div>
-      <a class="button button-outline" href="destaques.html">Ver os destaques <span aria-hidden="true">→</span></a>
+      <a class="botao botao-contorno" href="destaques.html">Ver os destaques <span aria-hidden="true">→</span></a>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="brand brand-footer" href="index.html" aria-label="CineClube — Página inicial">
+  <footer class="rodape-site">
+    <div class="rodape-conteudo">
+      <a class="marca marca-rodape" href="index.html" aria-label="CineClube — Página inicial">
         <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="lazy">
       </a>
-      <div class="footer-copy">
-        <p>© <span id="anoAtual"></span> CineClube · Anderson Neves.</p>
-        <p>Última atualização: <time id="dataModificacao"></time></p>
+      <div class="direitos-rodape">
+        <p>© <span id="ano-atual"></span> CineClube · Anderson Neves.</p>
+        <p>Última atualização: <time id="data-modificacao"></time></p>
       </div>
     </div>
   </footer>

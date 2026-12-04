@@ -13,78 +13,78 @@
   <link rel="stylesheet" href="estilos/cineclube.css">
   <script src="scripts/cineclube.js" defer></script>
 </head>
-<body data-page="highlights">
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html" aria-label="CineClube — Página inicial">
+<body data-pagina="destaques">
+  <header class="cabecalho-site">
+    <div class="cabecalho-conteudo">
+      <a class="marca" href="index.html" aria-label="CineClube — Página inicial">
         <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="eager">
       </a>
-      <button class="menu-toggle" id="menu-button" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false">
-        <span class="menu-icon" aria-hidden="true">☰</span>
+      <button class="botao-menu" id="botao-menu" type="button" aria-label="Abrir menu" aria-controls="menu-principal" aria-expanded="false">
+        <span class="icone-menu" aria-hidden="true">☰</span>
       </button>
-      <nav class="site-nav" id="menu" aria-label="Navegação principal">
+      <nav class="navegacao-site" id="menu-principal" aria-label="Navegação principal">
         <ul>
-          <li><a href="index.html" data-page-link="home">Página inicial</a></li>
-          <li><a href="lancamentos.html" data-page-link="launches">Lançamentos</a></li>
-          <li><a href="destaques.html" data-page-link="highlights" aria-current="page">Destaques</a></li>
+          <li><a href="index.html" data-link-pagina="inicio">Página inicial</a></li>
+          <li><a href="lancamentos.html" data-link-pagina="lancamentos">Lançamentos</a></li>
+          <li><a href="destaques.html" data-link-pagina="destaques" aria-current="page">Destaques</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main class="main-content container site-main">
-    <!-- Hero Banner -->
-    <section class="hero-banner">
-      <div class="hero-badge">
-        <span class="line"></span>
+  <main class="conteudo-principal recipiente principal-site" id="conteudo-principal">
+    <!-- Banner Principal -->
+    <section class="banner-destaque">
+      <div class="emblema-destaque">
+        <span class="linha"></span>
         <span>FILMES PARA REVIVER — E REDESCOBRIR</span>
       </div>
       <h1>Histórias que<br><em>não saem de cena.</em></h1>
       <p>Favoritos, clássicos e filmes que sempre encontram um novo motivo para voltar à tela.</p>
     </section>
 
-    <!-- Breadcrumb -->
-    <nav class="breadcrumb" aria-label="Navegação estrutural">
+    <!-- Caminho de Navegação -->
+    <nav class="caminho-navegacao" aria-label="Navegação estrutural">
       <a href="index.html">Início</a> / <span aria-current="page">Destaques</span>
     </nav>
 
     <!-- Seção Destaques -->
-    <section class="destaques-section" aria-labelledby="highlights-title">
-      <div class="section-header-top">
-        <div class="section-titles">
-          <span class="sub-label">FAVORITOS DA CURADORIA</span>
-          <h2 id="highlights-title">Destaques</h2>
+    <section class="secao-destaques" aria-labelledby="titulo-destaques">
+      <div class="cabecalho-secao-topo">
+        <div class="titulos-secao">
+          <span class="sub-etiqueta">FAVORITOS DA CURADORIA</span>
+          <h2 id="titulo-destaques">Destaques</h2>
         </div>
-        <span class="counter" id="destaquesCounter">Carregando histórias...</span>
+        <span class="contador" id="contador-destaques">Carregando histórias...</span>
       </div>
-      <p class="section-desc">Algumas histórias atravessam gerações. Aqui, cada escolha tem personalidade, emoção e espaço para ficar com você.</p>
+      <p class="descricao-secao">Algumas histórias atravessam gerações. Aqui, cada escolha tem personalidade, emoção e espaço para ficar com você.</p>
 
-      <!-- Grid de Cards (Preenchido dinamicamente via JavaScript) -->
-      <div class="cards-grid" id="moviesGrid"></div>
+      <!-- Grade de Cartões (Preenchida dinamicamente via JS com categoria "destaques") -->
+      <div class="grade-cartoes" id="grade-destaques"></div>
 
-      <p class="editorial-notice">Os títulos são sugestões editoriais. A disponibilidade para assistir pode variar conforme a região e o serviço de streaming.</p>
+      <p class="aviso-editorial">Os títulos são sugestões editoriais. A disponibilidade para assistir pode variar conforme a região e o serviço de streaming.</p>
     </section>
 
-    <!-- CTA Bottom Banner -->
-    <section class="cta-banner">
-      <div class="cta-content">
-        <div class="cta-sparkle">
+    <!-- Banner de Chamada para Ação Inferior -->
+    <section class="banner-chamada">
+      <div class="conteudo-chamada">
+        <div class="brilho-chamada">
           <span>SEMPRE CABE UMA NOVIDADE</span>
         </div>
         <h3>A próxima descoberta está por vir.</h3>
       </div>
-      <a href="lancamentos.html" class="cta-button">Ver lançamentos &rarr;</a>
+      <a href="lancamentos.html" class="botao-chamada">Ver lançamentos &rarr;</a>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <a class="brand brand-footer" href="index.html" aria-label="CineClube — Página inicial">
+  <footer class="rodape-site">
+    <div class="rodape-conteudo">
+      <a class="marca marca-rodape" href="index.html" aria-label="CineClube — Página inicial">
         <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="lazy">
       </a>
-      <div class="footer-copy">
-        <p>© <span id="anoAtual"></span> CineClube · Anderson Neves.</p>
-        <p>Última atualização: <time id="dataModificacao"></time></p>
+      <div class="direitos-rodape">
+        <p>© <span id="ano-atual"></span> CineClube · Anderson Neves.</p>
+        <p>Última atualização: <time id="data-modificacao"></time></p>
       </div>
     </div>
   </footer>

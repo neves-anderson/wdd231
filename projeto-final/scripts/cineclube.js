@@ -1,349 +1,431 @@
 document.addEventListener('DOMContentLoaded', () => {
-
-  
-  const menuButton = document.getElementById('menu-button');
-  const siteNav = document.querySelector('.site-nav');
-
-  if (menuButton && siteNav) {
-    menuButton.addEventListener('click', () => {
-      const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
-      menuButton.setAttribute('aria-expanded', !isExpanded);
-      siteNav.classList.toggle('is-open');
-    });
-
-    siteNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        siteNav.classList.remove('is-open');
-        menuButton.setAttribute('aria-expanded', 'false');
-      });
-    });
-  }
-
- const filmesInicial = [
-    {
-      titulo: "Cidade dos Anjos",
-      genero: "ROMANCE",
-      ano: 1998,
-      diretor: "Brad Silberling",
-      sinopse: "Uma médica e um anjo se encontram em uma história delicada sobre escolha e humanidade.",
-      poster: "imagens/cidade-dos-anjos.webp"
-    },
-    {
-      titulo: "A Chegada",
-      genero: "FICÇÃO CIENTÍFICA",
-      ano: 2016,
-      diretor: "Denis Villeneuve",
-      sinopse: "Uma linguista tenta encontrar uma linguagem comum com visitantes de outro mundo.",
-      poster: "imagens/a-chegada.webp"
-    },
-    {
-      titulo: "Tudo em Todo Lugar ao Mesmo Tempo",
-      genero: "AVENTURA",
-      ano: 2022,
-      diretor: "Daniel Kwan, Daniel Scheinert",
-      sinopse: "Uma aventura multiversal sobre família, identidade e as infinitas possibilidades da vida.",
-      poster: "imagens/tudo-em-todo-lugar-ao-mesmo-tempo.webp"
-    },
-    {
-      titulo: "Central do Brasil",
-      genero: "DRAMA",
-      ano: 1998,
-      diretor: "Walter Salles",
-      sinopse: "Uma ex-professora e um menino cruzam o país em busca de respostas e de um novo começo.",
-      poster: "imagens/central-do-brasil.webp"
-    }
-  ];
-
-  // Ajustado para usar uma variável exclusiva para a página inicial[cite: 2, 4]
-  const filmesInicialGrid = document.getElementById('filmesInicialGrid');
-
-  if (filmesInicialGrid) {
-    filmesInicialGrid.innerHTML = filmesInicial.map(filme => `
-      <article class="film-card">
-        <div class="film-poster">
-          <img src="${filme.poster}" alt="Pôster do filme ${filme.titulo}" loading="lazy" width="300" height="450">
-        </div>
-        <div class="film-info">
-          <div class="film-meta">
-            <span>${filme.genero}</span>
-            <span>${filme.ano}</span>
-          </div>
-          <h3>${filme.titulo}</h3>
-          <p>${filme.sinopse}</p>
-        </div>
-      </article>
-    `).join('');
-  }
-
-  // ==========================================
-  // 3. RENDERIZAÇÃO DA PÁGINA LANÇAMENTOS
-  // ==========================================
-  const filmesLancamentos = [
-    {
-      titulo: "Duna: Parte Dois",
-      genero: "FICÇÃO CIENTÍFICA",
-      ano: 2024,
-      diretor: "Denis Villeneuve",
-      sinopse: "Paul Atreides se une aos Fremen em uma jornada épica pelo destino de Arrakis.",
-      poster: "imagens/duna-parte-dois.webp"
-    },
-    {
-      titulo: "Rivais",
-      genero: "DRAMA",
-      ano: 2024,
-      diretor: "Luca Guadagnino",
-      sinopse: "Uma ex-tenista transforma uma disputa esportiva em um duelo pessoal intenso.",
-      poster: "imagens/rivais.webp"
-    },
-    {
-      titulo: "Divertida Mente 2",
-      genero: "ANIMAÇÃO",
-      ano: 2024,
-      diretor: "Kelsey Mann",
-      sinopse: "Riley cresce — e novas emoções chegam para bagunçar, expandir e enriquecer a central de comando.",
-      poster: "imagens/divertida-mente-2.webp"
-    },
-    {
-      titulo: "Ainda Estou Aqui",
-      genero: "DRAMA",
-      ano: 2024,
-      diretor: "Walter Salles",
-      sinopse: "Em meio à ditadura, Eunice Paiva luta para manter a família unida e buscar respostas.",
-      poster: "imagens/ainda-estou-aqui.webp"
-    }
-  ];
-
-  // Ajustado para usar uma variável exclusiva para a página de lançamentos[cite: 3, 4]
-  const filmesLancamentosGrid = document.getElementById('filmesLancamentosGrid');
-
-  if (filmesLancamentosGrid) {
-    filmesLancamentosGrid.innerHTML = filmesLancamentos.map(filme => `
-      <article class="film-card">
-        <div class="film-poster">
-          <img src="${filme.poster}" alt="Pôster do filme ${filme.titulo}" loading="lazy" width="300" height="450">
-        </div>
-        <div class="film-info">
-          <div class="film-meta">
-            <span>${filme.genero}</span>
-            <span>${filme.ano}</span>
-          </div>
-          <h3>${filme.titulo}</h3>
-          <p>${filme.sinopse}</p>
-        </div>
-      </article>
-    `).join('');
-  }
-
-
-  // ==========================================
-  // 4. RENDERIZAÇÃO DA PÁGINA DE DESTAQUES
-  // ==========================================
-  const filmesDestaques = [
-    {
-      titulo: "O Poderoso Chefão",
-      genero: "CRIME / DRAMA",
-      ano: 1972,
-      diretor: "Francis Ford Coppola",
-      sinopse: "A saga da família Corleone e a transição de poder na máfia americana.",
-      poster: "imagens/o-poderoso-chefao.webp"
-    },
-    {
-      titulo: "Matrix",
-      genero: "FICÇÃO CIENTÍFICA",
-      ano: 1999,
-      diretor: "Lana e Lilly Wachowski",
-      sinopse: "Um hacker começa a questionar a realidade e descobre que o mundo esconde outra camada.",
-      poster: "imagens/matrix.webp"
-    },
-    {
-      titulo: "A Viagem de Chihiro",
-      genero: "ANIMAÇÃO",
-      ano: 2001,
-      diretor: "Hayao Miyazaki",
-      sinopse: "Uma jovem precisa encontrar coragem em um mundo mágico para salvar sua família.",
-      poster: "imagens/a-viagem-de-chihiro.webp"
-    },
-    {
-      titulo: "Cidade dos Anjos",
-      genero: "ROMANCE",
-      ano: 1998,
-      diretor: "Brad Silberling",
-      sinopse: "Uma médica e um anjo se encontram em uma história delicada sobre escolha e humanidade.",
-      poster: "imagens/cidade-dos-anjos.webp"
-    },
-    {
-      titulo: "Central do Brasil",
-      genero: "DRAMA",
-      ano: 1998,
-      diretor: "Walter Salles",
-      sinopse: "Uma ex-professora e um menino cruzam o país em busca de respostas e de um novo começo.",
-      poster: "imagens/central-do-brasil.webp"
-    },
-    {
-      titulo: "O Resgate do Soldado Ryan",
-      genero: "DRAMA / GUERRA",
-      ano: 1998,
-      diretor: "Steven Spielberg",
-      sinopse: "O filme retrata a Segunda Guerra Mundial e a invasão da Normandia, mostrando o heroísmo e os sacrifícios dos soldados que precisam procurar o soldado Ryan e garantir o seu retorno, com vida, para casa.",
-      poster: "imagens/o-resgate-soldado-ryan.webp"
-    },
-    {
-      titulo: "A Chegada",
-      genero: "FICÇÃO CIENTÍFICA",
-      ano: 2016,
-      diretor: "Denis Villeneuve",
-      sinopse: "Uma linguista tenta encontrar uma linguagem comum com visitantes de outro mundo.",
-      poster: "imagens/a-chegada.webp"
-    },
-    {
-      titulo: "Tudo em Todo Lugar ao Mesmo Tempo",
-      genero: "DRAMA",
-      ano: 1998,
-      diretor: "Daniel Kwan, Daniel Scheinert",
-      sinopse: "Uma viagem pelo país se transforma em uma relação inesperada de afeto e esperança.",
-      poster: "imagens/tudo-em-todo-lugar-ao-mesmo-tempo.webp"
-    }
-  ];
-
-  const moviesGrid = document.getElementById('moviesGrid');
-  const destaquesCounter = document.getElementById('destaquesCounter');
-
-  if (moviesGrid) {
-    moviesGrid.innerHTML = filmesDestaques.map(filme => `
-      <article class="movie-card">
-        <div class="card-poster">
-          <img src="${filme.poster}" alt="Pôster do filme ${filme.titulo}" loading="lazy" width="300" height="450">
-        </div>
-        <div class="card-body">
-          <div class="card-meta-info">
-            <span>${filme.genero}</span>
-            <span>${filme.ano}</span>
-          </div>
-          <h3 class="movie-title">${filme.titulo}</h3>
-          <p class="movie-synopsis">${filme.sinopse}</p>
-          <p class="director">Direção: ${filme.diretor}</p>
-        </div>
-      </article>
-    `).join('');
-
-    if (destaquesCounter) {
-      const total = filmesDestaques.length;
-      destaquesCounter.textContent = `${total < 10 ? '0' + total : total} Histórias selecionadas`;
-    }
-  }
-
-  // ==========================================
-  // 5. NEWSLETTER, MODAL & LOCALSTORAGE
-  // ==========================================
-  const newsletterForm = document.querySelector('[data-newsletter-form]');
-  const successModal = document.getElementById('successModal');
-  const closeModalBtn = document.getElementById('closeModalBtn');
-
-  const inscritoSalvo = localStorage.getItem('cineclube_inscrito');
-  if (inscritoSalvo && newsletterForm) {
-    const statusText = document.getElementById('newsletter-status');
-    if (statusText) {
-      statusText.textContent = `Você já assina nossas novidades com o e-mail: ${inscritoSalvo}`;
-    }
-  }
-
-  if (newsletterForm && successModal) {
-    newsletterForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      
-      const emailInput = newsletterForm.querySelector('input[type="email"]');
-      if (emailInput && emailInput.value) {
-        localStorage.setItem('cineclube_inscrito', emailInput.value);
-      }
-
-      successModal.classList.add('is-open');
-      successModal.setAttribute('aria-hidden', 'false');
-      newsletterForm.reset();
-    });
-
-    const closeModal = () => {
-      successModal.classList.remove('is-open');
-      successModal.setAttribute('aria-hidden', 'true');
-    };
-
-    if (closeModalBtn) {
-      closeModalBtn.addEventListener('click', closeModal);
-    }
-
-    successModal.addEventListener('click', (e) => {
-      if (e.target === successModal) {
-        closeModal();
-      }
-    });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && successModal.classList.contains('is-open')) {
-        closeModal();
-      }
-    });
-  }
-
-  // ==========================================
-  // 6. CARROSSEL DA HERO (SE EXISTIR)
-  // ==========================================
-  const carousel = document.querySelector('[data-carousel]');
-  if (carousel) {
-    const slides = carousel.querySelectorAll('[data-slide]');
-    const dots = carousel.querySelectorAll('.carousel-dot');
-    const prevBtn = carousel.querySelector('[data-carousel-prev]');
-    const nextBtn = carousel.querySelector('[data-carousel-next]');
-    let currentIndex = 0;
-
-    const updateCarousel = (index) => {
-      slides.forEach((slide, i) => {
-        const isActive = i === index;
-        slide.classList.toggle('is-active', isActive);
-        slide.setAttribute('aria-hidden', !isActive);
-      });
-
-      dots.forEach((dot, i) => {
-        const isActive = i === index;
-        dot.classList.toggle('is-active', isActive);
-        dot.setAttribute('aria-pressed', isActive);
-      });
-
-      currentIndex = index;
-    };
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        const nextIndex = (currentIndex + 1) % slides.length;
-        updateCarousel(nextIndex);
-      });
-    }
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
-        updateCarousel(prevIndex);
-      });
-    }
-
-    dots.forEach((dot, index) => {
-      dot.addEventListener('click', () => {
-        updateCarousel(index);
-      });
-    });
-  }
-
-  // ==========================================
-  // 7. ATUALIZAÇÃO DINÂMICA DO FOOTER
-  // ==========================================
-  const anoAtualSpan = document.getElementById('anoAtual');
-  if (anoAtualSpan) {
-    anoAtualSpan.textContent = new Date().getFullYear();
-  }
-
-  const dataModificacaoTime = document.getElementById('dataModificacao');
-  if (dataModificacaoTime) {
-    const lastModifiedDate = new Date(document.lastModified);
-    const options = { day: '2-digit', month: '2-digit', year: 'numeric' };
-    dataModificacaoTime.textContent = lastModifiedDate.toLocaleDateString('pt-BR', options);
-    dataModificacaoTime.setAttribute('datetime', document.lastModified);
-  }
+  iniciarRecursosGlobais();
+  iniciarCarrossel();
+  iniciarBoletimEModal();
+  preencherEmailDaUrl();
+  carregarFilmes();
 });
+
+/**
+ * Carrega dados/filmes.json e renderiza os cartões conforme a página atual
+ */
+async function carregarFilmes() {
+  const elementoPagina = document.body.dataset.pagina;
+  const gradeLancamentos = document.getElementById('grade-lancamentos');
+  const gradeDestaques = document.getElementById('grade-destaques');
+
+  if (!gradeLancamentos && !gradeDestaques) return;
+
+  try {
+    const resposta = await fetch('dados/filmes.json');
+    if (!resposta.ok) {
+      throw new Error(`Erro ao carregar dados/filmes.json: ${resposta.status}`);
+    }
+
+    const filmes = await resposta.json();
+
+    // 1. Página inicial: alterna aleatoriamente entre lançamentos e destaques
+    if (elementoPagina === 'inicio' && gradeLancamentos) {
+      const elegiveis = filmes.filter(
+        (filme) => filme.categoria === 'lancamentos' || filme.categoria === 'destaques'
+      );
+      const embaralhados = embaralharArray(elegiveis);
+      renderizarGradeFilmes(gradeLancamentos, embaralhados.slice(0, 8));
+    }
+
+    // 2. Página de lançamentos: apenas categoria "lancamentos"
+    if (elementoPagina === 'lancamentos' && gradeLancamentos) {
+      const lancamentos = filmes.filter((filme) => filme.categoria === 'lancamentos');
+      renderizarGradeFilmes(gradeLancamentos, lancamentos);
+
+      const contadorTotal = document.querySelector('.total-catalogo');
+      if (contadorTotal) {
+        contadorTotal.textContent = `${String(lancamentos.length).padStart(2, '0')} histórias selecionadas`;
+      }
+    }
+
+    // 3. Página de destaques: apenas categoria "destaques"
+    if (elementoPagina === 'destaques' && gradeDestaques) {
+      const destaques = filmes.filter((filme) => filme.categoria === 'destaques');
+      renderizarGradeFilmes(gradeDestaques, destaques);
+
+      const contadorDestaques = document.getElementById('contador-destaques');
+      if (contadorDestaques) {
+        contadorDestaques.textContent = `${destaques.length} filmes em destaque`;
+      }
+    }
+  } catch (erro) {
+    console.error('Falha ao carregar ou renderizar os filmes:', erro);
+    if (gradeLancamentos) {
+      renderizarAviso(gradeLancamentos, 'Não foi possível carregar os filmes no momento.');
+    }
+    if (gradeDestaques) {
+      renderizarAviso(gradeDestaques, 'Não foi possível carregar os destaques no momento.');
+    }
+  }
+}
+
+/**
+ * Exibe uma mensagem de aviso em um contêiner usando nós de texto
+ */
+function renderizarAviso(container, mensagem) {
+  if (!container) return;
+  container.replaceChildren();
+
+  const aviso = document.createElement('p');
+  aviso.className = 'aviso-editorial';
+  aviso.textContent = mensagem;
+  container.appendChild(aviso);
+}
+
+/**
+ * Renderiza os cartões de filme no contêiner indicado usando APIs do DOM
+ */
+function renderizarGradeFilmes(container, listaFilmes) {
+  if (!container) return;
+  container.replaceChildren();
+
+  if (!listaFilmes || listaFilmes.length === 0) {
+    renderizarAviso(container, 'Nenhum filme encontrado nesta seleção.');
+    return;
+  }
+
+  listaFilmes.forEach((filme) => {
+    const cartao = document.createElement('article');
+    cartao.className = 'cartao-filme';
+
+    const divCartaz = document.createElement('div');
+    divCartaz.className = 'cartaz-filme';
+
+    const img = document.createElement('img');
+    img.src = filme.poster;
+    img.alt = `Pôster do filme ${filme.titulo}`;
+    img.className = 'imagem-cartaz';
+    img.width = 300;
+    img.height = 450;
+    img.loading = 'lazy';
+
+    if (filme.streamer) {
+      const link = document.createElement('a');
+      link.href = filme.streamer;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.className = 'link-cartaz';
+      link.setAttribute('aria-label', `Assistir ${filme.titulo}`);
+      link.appendChild(img);
+      divCartaz.appendChild(link);
+    } else {
+      divCartaz.appendChild(img);
+    }
+
+    const divInfo = document.createElement('div');
+    divInfo.className = 'info-filme';
+
+    const divMeta = document.createElement('div');
+    divMeta.className = 'meta-filme';
+
+    const spanGenero = document.createElement('span');
+    spanGenero.className = 'genero-filme';
+    spanGenero.textContent = filme.genero;
+
+    const spanAno = document.createElement('span');
+    spanAno.className = 'ano-filme';
+    spanAno.textContent = String(filme.ano);
+
+    divMeta.append(spanGenero, spanAno);
+
+    const h3 = document.createElement('h3');
+    h3.className = 'titulo-filme-card';
+    h3.textContent = filme.titulo;
+
+    const pSinopse = document.createElement('p');
+    pSinopse.className = 'sinopse-filme';
+    pSinopse.textContent = filme.sinopse;
+
+    divInfo.append(divMeta, h3, pSinopse);
+
+    if (filme.diretor) {
+      const pDiretor = document.createElement('p');
+      pDiretor.className = 'credito-filme';
+      pDiretor.textContent = `Direção: ${filme.diretor}`;
+      divInfo.appendChild(pDiretor);
+    }
+
+    cartao.append(divCartaz, divInfo);
+    container.appendChild(cartao);
+  });
+}
+
+/**
+ * Embaralha uma cópia do array usando o algoritmo Fisher-Yates
+ */
+function embaralharArray(array) {
+  const copia = [...array];
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
+
+/**
+ * Preenche o e-mail automaticamente na página assinantes.html caso esteja na URL
+ */
+function preencherEmailDaUrl() {
+  const elementoPagina = document.body.dataset.pagina;
+  if (elementoPagina === 'assinantes') {
+    const parametrosUrl = new URLSearchParams(window.location.search);
+    const emailParametro = parametrosUrl.get('email');
+    const campoEmailCadastro = document.getElementById('campo-email-cadastro');
+
+    if (emailParametro && campoEmailCadastro) {
+      campoEmailCadastro.value = emailParametro;
+    }
+  }
+}
+
+/**
+ * Controle do formulário da home (redirecionamento) e do cadastro completo com modal
+ */
+function iniciarBoletimEModal() {
+  const formularioNewsletter = document.querySelector('[data-formulario-boletim]');
+  const campoEmailHome = document.getElementById('campo-email');
+  const statusEmail = document.getElementById('status-email');
+
+  const formularioCadastro = document.getElementById('formulario-completo');
+  const campoNome = document.getElementById('campo-nome');
+  const campoEmailCadastro = document.getElementById('campo-email-cadastro');
+
+  const modal = document.getElementById('modal-sucesso');
+  const botaoFechar = document.getElementById('botao-fechar-modal');
+  const conteudoModal = document.getElementById('conteudo-modal');
+
+  let ultimoFoco = null;
+  let formParaResetar = null;
+
+  function preencherMensagemModal(nome, email) {
+    if (!conteudoModal) return;
+    conteudoModal.replaceChildren();
+
+    const strongNome = document.createElement('strong');
+    strongNome.textContent = nome;
+
+    const strongEmail = document.createElement('strong');
+    strongEmail.textContent = email;
+
+    conteudoModal.append(
+      'Obrigado por se juntar ao CineClube, ',
+      strongNome,
+      '! Em breve, você receberá novidades e recomendações de filmes no seu e-mail (',
+      strongEmail,
+      ').'
+    );
+  }
+
+  function abrirModal(nome, email) {
+    if (!modal) return;
+    ultimoFoco = document.activeElement;
+
+    preencherMensagemModal(nome, email);
+
+    modal.classList.add('esta-aberto');
+    modal.setAttribute('aria-hidden', 'false');
+
+    if (botaoFechar) {
+      botaoFechar.focus();
+    }
+  }
+
+  function fecharModal() {
+    if (!modal) return;
+    modal.classList.remove('esta-aberto');
+    modal.setAttribute('aria-hidden', 'true');
+
+    if (formParaResetar) {
+      formParaResetar.reset();
+      formParaResetar = null;
+    }
+
+    if (ultimoFoco && typeof ultimoFoco.focus === 'function') {
+      ultimoFoco.focus();
+    }
+  }
+
+  if (formularioNewsletter) {
+    formularioNewsletter.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+
+      const email = campoEmailHome ? campoEmailHome.value.trim() : '';
+      if (!email) {
+        if (statusEmail) {
+          statusEmail.textContent = 'Por favor, informe um endereço de e-mail válido.';
+        }
+        return;
+      }
+
+      window.location.href = `assinantes.html?email=${encodeURIComponent(email)}`;
+    });
+  }
+
+  if (formularioCadastro) {
+    formularioCadastro.addEventListener('submit', (evento) => {
+      evento.preventDefault();
+
+      const nome = campoNome ? campoNome.value.trim() : '';
+      const email = campoEmailCadastro ? campoEmailCadastro.value.trim() : '';
+
+      if (!nome || !email) return;
+
+      formParaResetar = formularioCadastro;
+      abrirModal(nome, email);
+    });
+  }
+
+  if (botaoFechar) {
+    botaoFechar.addEventListener('click', fecharModal);
+  }
+
+  if (modal) {
+    modal.addEventListener('click', (evento) => {
+      if (evento.target === modal) {
+        fecharModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (evento) => {
+    if (evento.key === 'Escape' && modal && modal.classList.contains('esta-aberto')) {
+      fecharModal();
+    }
+  });
+}
+
+/**
+ * Controle do carrossel da página inicial
+ */
+function iniciarCarrossel() {
+  const carrossel = document.querySelector('[data-carrossel]');
+  if (!carrossel) return;
+
+  const slides = Array.from(carrossel.querySelectorAll('[data-slide]'));
+  const pontos = Array.from(carrossel.querySelectorAll('[data-slide-para]'));
+  const botaoAnterior = carrossel.querySelector('[data-carrossel-anterior]');
+  const botaoProximo = carrossel.querySelector('[data-carrossel-proximo]');
+  const statusEl = carrossel.querySelector('[data-status-carrossel]');
+
+  if (slides.length === 0) return;
+
+  let indiceAtual = slides.findIndex((slide) => slide.classList.contains('esta-ativo'));
+  if (indiceAtual < 0) indiceAtual = 0;
+
+  let intervaloAutoplay = null;
+
+  function mostrarSlide(novoIndice) {
+    indiceAtual = (novoIndice + slides.length) % slides.length;
+
+    slides.forEach((slide, idx) => {
+      const ativo = idx === indiceAtual;
+      slide.classList.toggle('esta-ativo', ativo);
+      slide.setAttribute('aria-hidden', String(!ativo));
+    });
+
+    pontos.forEach((ponto, idx) => {
+      const ativo = idx === indiceAtual;
+      ponto.classList.toggle('esta-ativo', ativo);
+      ponto.setAttribute('aria-pressed', String(ativo));
+    });
+
+    if (statusEl) {
+      statusEl.textContent = `Slide ${indiceAtual + 1} de ${slides.length}`;
+    }
+  }
+
+  function proximoSlide() {
+    mostrarSlide(indiceAtual + 1);
+  }
+
+  function slideAnterior() {
+    mostrarSlide(indiceAtual - 1);
+  }
+
+  function iniciarAutoplay() {
+    pararAutoplay();
+    intervaloAutoplay = window.setInterval(proximoSlide, 6500);
+  }
+
+  function pararAutoplay() {
+    if (intervaloAutoplay !== null) {
+      window.clearInterval(intervaloAutoplay);
+      intervaloAutoplay = null;
+    }
+  }
+
+  if (botaoProximo) {
+    botaoProximo.addEventListener('click', () => {
+      proximoSlide();
+      iniciarAutoplay();
+    });
+  }
+
+  if (botaoAnterior) {
+    botaoAnterior.addEventListener('click', () => {
+      slideAnterior();
+      iniciarAutoplay();
+    });
+  }
+
+  pontos.forEach((ponto) => {
+    ponto.addEventListener('click', () => {
+      const destino = Number(ponto.dataset.slidePara);
+      if (!Number.isNaN(destino)) {
+        mostrarSlide(destino);
+        iniciarAutoplay();
+      }
+    });
+  });
+
+  carrossel.addEventListener('mouseenter', pararAutoplay);
+  carrossel.addEventListener('mouseleave', iniciarAutoplay);
+
+  mostrarSlide(indiceAtual);
+  iniciarAutoplay();
+}
+
+/**
+ * Recursos globais: menu mobile, ano atual e data de modificação do rodapé
+ */
+function iniciarRecursosGlobais() {
+  const botaoMenu = document.getElementById('botao-menu');
+  const menuPrincipal = document.getElementById('menu-principal');
+
+  if (botaoMenu && menuPrincipal) {
+    botaoMenu.addEventListener('click', () => {
+      const estaAberto = menuPrincipal.classList.toggle('esta-aberto');
+      botaoMenu.setAttribute('aria-expanded', String(estaAberto));
+    });
+
+    menuPrincipal.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        menuPrincipal.classList.remove('esta-aberto');
+        botaoMenu.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  const anoAtualEl = document.getElementById('ano-atual');
+  if (anoAtualEl) {
+    anoAtualEl.textContent = String(new Date().getFullYear());
+  }
+
+  const dataModifEl = document.getElementById('data-modificacao');
+  if (dataModifEl) {
+    const dataObj = new Date(document.lastModified);
+    if (!Number.isNaN(dataObj.getTime())) {
+      dataModifEl.textContent = dataObj.toLocaleDateString('pt-BR', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric'
+      });
+    }
+  }
+}
