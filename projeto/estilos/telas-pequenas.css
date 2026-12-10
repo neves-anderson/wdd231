@@ -221,7 +221,6 @@ ul {
 
 .conteudo-destaque p {
   font-size: 1.05rem;
-  color: var(--texto-suave);
   margin-bottom: 2rem;
   max-width: 550px;
 }
