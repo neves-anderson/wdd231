@@ -1,0 +1,75 @@
+@media (max-width: 900px) {
+  .botao-menu {
+    display: block;
+  }
+
+  .navegacao-site {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--fundo-secundario);
+    border-bottom: 1px solid var(--cor-borda);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+  }
+
+  .navegacao-site.esta-aberto {
+    max-height: 300px;
+  }
+
+  .navegacao-site ul {
+    flex-direction: column;
+    padding: 1.5rem 2rem;
+    gap: 1rem;
+  }
+
+  .secao-boletim {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .chamada-editorial {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem;
+  }
+
+  .banner-chamada {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .carrossel-destaque {
+    height: 65vh;
+  }
+
+  .conteudo-destaque {
+    bottom: 3rem;
+  }
+
+  .controles-carrossel {
+    bottom: 1rem;
+    right: 1.5rem;
+  }
+
+  .opcoes-radio {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .rodape-conteudo {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .direitos-rodape {
+    text-align: left;
+  }
+}

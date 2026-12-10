@@ -1,7 +1,3 @@
-/* ================================================================= */
-/* CINECLUBE - ESTILOS PRINCIPAIS (CINECLUBE.CSS)                    */
-/* ================================================================= */
-
 :root {
   --fundo-principal: #171513;
   --fundo-secundario: #221f1c;
@@ -16,7 +12,7 @@
   --fonte-serif: 'Playfair Display', serif;
 }
 
-/* Reset Global */
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
@@ -58,9 +54,6 @@ ul {
   border: 0;
 }
 
-/* ================================================================= */
-/* CABEÇALHO & NAVEGAÇÃO                                             */
-/* ================================================================= */
 .cabecalho-site {
   position: sticky;
   z-index: 100;
@@ -72,7 +65,7 @@ ul {
 }
 
 .cabecalho-conteudo {
-  max-width: 1280px;
+  max-width: 1580px;
   margin: 0 auto;
   padding: 1rem 2rem;
   display: flex;
@@ -105,7 +98,7 @@ ul {
 
 .navegacao-site a {
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--texto-suave);
   transition: color 0.2s;
   padding: 0.5rem 0;
@@ -127,9 +120,6 @@ ul {
   background-color: var(--ouro);
 }
 
-/* ================================================================= */
-/* CARROSSEL DE DESTAQUES                                            */
-/* ================================================================= */
 .carrossel-destaque {
   position: relative;
   width: 100%;
@@ -238,7 +228,6 @@ ul {
   max-width: 550px;
 }
 
-/* Botões */
 .botao {
   display: inline-flex;
   align-items: center;
@@ -272,7 +261,6 @@ ul {
   color: var(--ouro);
 }
 
-/* Controles do Carrossel */
 .controles-carrossel {
   position: absolute;
   bottom: 2rem;
@@ -330,9 +318,6 @@ ul {
   border-color: var(--ouro);
 }
 
-/* ================================================================= */
-/* SEÇÕES DE CONTEÚDO E GRADE DE FILMES                              */
-/* ================================================================= */
 .principal-site {
   max-width: 1280px;
   margin: 0 auto;
@@ -472,9 +457,6 @@ ul {
   padding-top: 0.75rem;
 }
 
-/* ================================================================= */
-/* CHAMADA EDITORIAL & BOLETIM INFORMATIVO (NEWSLETTER)              */
-/* ================================================================= */
 .chamada-editorial {
   background-color: var(--fundo-secundario);
   border: 1px solid var(--cor-borda);
@@ -579,9 +561,6 @@ ul {
   margin-top: 0.5rem;
 }
 
-/* ================================================================= */
-/* MODAL DE CONFIRMAÇÃO                                              */
-/* ================================================================= */
 .modal-sobreposicao {
   position: fixed;
   inset: 0;
@@ -660,9 +639,6 @@ ul {
   background-color: var(--ouro-hover);
 }
 
-/* ================================================================= */
-/* PÁGINA DESTAQUES & BANNERS                                        */
-/* ================================================================= */
 .recipiente {
   max-width: 1280px;
   margin: 0 auto;
@@ -770,7 +746,6 @@ ul {
   margin-bottom: 3rem;
 }
 
-/* Banner Chamada para Ação (CTA Inferior) */
 .banner-chamada {
   background: linear-gradient(135deg, var(--fundo-secundario) 0%, #1f1c18 100%);
   border: 1px solid var(--cor-borda);
@@ -817,9 +792,6 @@ ul {
   border-color: var(--ouro);
 }
 
-/* ================================================================= */
-/* PÁGINA DE FORMULÁRIO DE CADASTRO (ASSOCIACAO.HTML)                */
-/* ================================================================= */
 .secao-formulario-cadastro {
   max-width: 700px;
   margin: 0 auto 4rem auto;
@@ -905,9 +877,6 @@ ul {
   justify-content: center;
 }
 
-/* ================================================================= */
-/* RODAPÉ                                                            */
-/* ================================================================= */
 .rodape-site {
   border-top: 1px solid var(--cor-borda);
   background-color: #000;
@@ -915,7 +884,7 @@ ul {
 }
 
 .rodape-conteudo {
-  max-width: 1280px;
+  max-width: 1580px;
   margin: 0 auto;
   padding: 0 2rem;
   display: flex;
@@ -924,86 +893,8 @@ ul {
 }
 
 .direitos-rodape {
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: var(--texto-suave);
   text-align: right;
 }
 
-/* ================================================================= */
-/* RESPONSIVIDADE                                                    */
-/* ================================================================= */
-@media (max-width: 900px) {
-  .botao-menu {
-    display: block;
-  }
-
-  .navegacao-site {
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    background-color: var(--fundo-secundario);
-    border-bottom: 1px solid var(--cor-borda);
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height 0.3s ease-out;
-  }
-
-  .navegacao-site.esta-aberto {
-    max-height: 300px;
-  }
-
-  .navegacao-site ul {
-    flex-direction: column;
-    padding: 1.5rem 2rem;
-    gap: 1rem;
-  }
-
-  .secao-boletim {
-    grid-template-columns: 1fr;
-    padding: 2.5rem 1.5rem;
-  }
-
-  .chamada-editorial {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 2rem;
-  }
-
-  .banner-chamada {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.5rem;
-  }
-}
-
-@media (max-width: 600px) {
-  .carrossel-destaque {
-    height: 65vh;
-  }
-
-  .conteudo-destaque {
-    bottom: 3rem;
-  }
-
-  .controles-carrossel {
-    bottom: 1rem;
-    right: 1.5rem;
-  }
-
-  .opcoes-radio {
-    flex-direction: column;
-    gap: 0.75rem;
-  }
-
-  .rodape-conteudo {
-    flex-direction: column;
-    gap: 1.5rem;
-    align-items: flex-start;
-    text-align: left;
-  }
-
-  .direitos-rodape {
-    text-align: left;
-  }
-}

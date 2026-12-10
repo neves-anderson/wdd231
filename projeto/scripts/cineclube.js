@@ -411,21 +411,5 @@ function iniciarRecursosGlobais() {
       });
     });
   }
-
-  const anoAtualEl = document.getElementById('ano-atual');
-  if (anoAtualEl) {
-    anoAtualEl.textContent = String(new Date().getFullYear());
-  }
-
-  const dataModifEl = document.getElementById('data-modificacao');
-  if (dataModifEl) {
-    const dataObj = new Date(document.lastModified);
-    if (!Number.isNaN(dataObj.getTime())) {
-      dataModifEl.textContent = dataObj.toLocaleDateString('pt-BR', {
-        day: '2-digit',
-        month: '2-digit',
-        year: 'numeric'
-      });
-    }
-  }
+ 
 }

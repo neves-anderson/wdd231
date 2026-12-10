@@ -10,8 +10,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos/cineclube.css">
+  <link rel="stylesheet" href="estilos/telas-grandes.css">
+  <link rel="stylesheet" href="estilos/telas-pequenas.css">
   <script src="scripts/cineclube.js" defer></script>
+  <script src="scripts/data.js" defer></script>
 </head>
 <body data-pagina="destaques">
   <header class="cabecalho-site">
@@ -52,7 +54,7 @@
     <section class="secao-destaques" aria-labelledby="titulo-destaques">
       <div class="cabecalho-secao-topo">
         <div class="titulos-secao">
-          <span class="sub-etiqueta">FAVORITOS DA CURADORIA</span>
+          <span class="sub-etiqueta">FAVORITOS DO PÚBLICO</span>
           <h2 id="titulo-destaques">Destaques</h2>
         </div>
         <span class="contador" id="contador-destaques">Carregando histórias...</span>
@@ -62,7 +64,7 @@
       <!-- Grade de Cartões (Preenchida dinamicamente via JS com categoria "destaques") -->
       <div class="grade-cartoes" id="grade-destaques"></div>
 
-      <p class="aviso-editorial">Os títulos são sugestões editoriais. A disponibilidade para assistir pode variar conforme a região e o serviço de streaming.</p>
+      <p class="aviso-editorial">Reúna a Família e desfrute de momentos inesquecíveis juntos.</p>
     </section>
 
     <!-- Banner de Chamada para Ação Inferior -->
@@ -83,8 +85,8 @@
         <img src="imagens/logo.png" alt="Logotipo da empresa CineClube" width="120" height="40" loading="lazy">
       </a>
       <div class="direitos-rodape">
-        <p>© <span id="ano-atual"></span> CineClube · Anderson Neves.</p>
-        <p>Última atualização: <time id="data-modificacao"></time></p>
+        <p>&copy; <span id="ano-atual"></span> CineClube - Anderson Neves</p>
+        <p id="ultimaModificacao">Última Modificação: <span></span></p>
       </div>
     </div>
   </footer>
