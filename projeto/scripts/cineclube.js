@@ -6,9 +6,6 @@ document.addEventListener('DOMContentLoaded', () => {
   carregarFilmes();
 });
 
-/**
- * Carrega dados/filmes.json e renderiza os cartões conforme a página atual
- */
 async function carregarFilmes() {
   const elementoPagina = document.body.dataset.pagina;
   const gradeLancamentos = document.getElementById('grade-lancamentos');
@@ -24,7 +21,7 @@ async function carregarFilmes() {
 
     const filmes = await resposta.json();
 
-    // 1. Página inicial: alterna aleatoriamente entre lançamentos e destaques
+    
     if (elementoPagina === 'inicio' && gradeLancamentos) {
       const elegiveis = filmes.filter(
         (filme) => filme.categoria === 'lancamentos' || filme.categoria === 'destaques'
@@ -33,7 +30,7 @@ async function carregarFilmes() {
       renderizarGradeFilmes(gradeLancamentos, embaralhados.slice(0, 8));
     }
 
-    // 2. Página de lançamentos: apenas categoria "lancamentos"
+    
     if (elementoPagina === 'lancamentos' && gradeLancamentos) {
       const lancamentos = filmes.filter((filme) => filme.categoria === 'lancamentos');
       renderizarGradeFilmes(gradeLancamentos, lancamentos);
@@ -44,7 +41,7 @@ async function carregarFilmes() {
       }
     }
 
-    // 3. Página de destaques: apenas categoria "destaques"
+    
     if (elementoPagina === 'destaques' && gradeDestaques) {
       const destaques = filmes.filter((filme) => filme.categoria === 'destaques');
       renderizarGradeFilmes(gradeDestaques, destaques);
@@ -65,9 +62,6 @@ async function carregarFilmes() {
   }
 }
 
-/**
- * Exibe uma mensagem de aviso em um contêiner usando nós de texto
- */
 function renderizarAviso(container, mensagem) {
   if (!container) return;
   container.replaceChildren();
@@ -78,9 +72,6 @@ function renderizarAviso(container, mensagem) {
   container.appendChild(aviso);
 }
 
-/**
- * Renderiza os cartões de filme no contêiner indicado usando APIs do DOM
- */
 function renderizarGradeFilmes(container, listaFilmes) {
   if (!container) return;
   container.replaceChildren();
@@ -156,9 +147,7 @@ function renderizarGradeFilmes(container, listaFilmes) {
   });
 }
 
-/**
- * Embaralha uma cópia do array usando o algoritmo Fisher-Yates
- */
+
 function embaralharArray(array) {
   const copia = [...array];
   for (let i = copia.length - 1; i > 0; i--) {
@@ -168,9 +157,6 @@ function embaralharArray(array) {
   return copia;
 }
 
-/**
- * Preenche o e-mail automaticamente na página assinantes.html caso esteja na URL
- */
 function preencherEmailDaUrl() {
   const elementoPagina = document.body.dataset.pagina;
   if (elementoPagina === 'assinantes') {
@@ -184,9 +170,6 @@ function preencherEmailDaUrl() {
   }
 }
 
-/**
- * Controle do formulário da home (redirecionamento) e do cadastro completo com modal
- */
 function iniciarBoletimEModal() {
   const formularioNewsletter = document.querySelector('[data-formulario-boletim]');
   const campoEmailHome = document.getElementById('campo-email');
@@ -300,9 +283,7 @@ function iniciarBoletimEModal() {
   });
 }
 
-/**
- * Controle do carrossel da página inicial
- */
+
 function iniciarCarrossel() {
   const carrossel = document.querySelector('[data-carrossel]');
   if (!carrossel) return;
@@ -391,9 +372,7 @@ function iniciarCarrossel() {
   iniciarAutoplay();
 }
 
-/**
- * Recursos globais: menu mobile, ano atual e data de modificação do rodapé
- */
+
 function iniciarRecursosGlobais() {
   const botaoMenu = document.getElementById('botao-menu');
   const menuPrincipal = document.getElementById('menu-principal');
